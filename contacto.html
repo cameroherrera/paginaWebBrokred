@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contacto | Brokred</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<!-- Floating Social Buttons -->
+<div class="social-float">
+  <a
+    href="https://wa.me/5215512345678"
+    target="_blank"
+    rel="noopener"
+    class="social-btn whatsapp"
+    aria-label="WhatsApp"
+  >
+    <!-- WhatsApp SVG -->
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M19.11 17.44c-.27-.14-1.61-.79-1.86-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.15-.42-2.19-1.35-.81-.72-1.36-1.61-1.52-1.88-.16-.27-.02-.42.12-.56.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.48-.84-2.03-.22-.53-.45-.46-.61-.47h-.52c-.18 0-.48.07-.73.34-.25.27-.95.93-.95 2.27s.98 2.64 1.11 2.82c.14.18 1.93 2.95 4.69 4.13.66.28 1.18.45 1.58.57.66.21 1.26.18 1.73.11.53-.08 1.61-.66 1.84-1.3.23-.64.23-1.18.16-1.3-.07-.11-.25-.18-.52-.32z"/>
+      <path d="M26.67 5.33A13.26 13.26 0 0016.01 1.33C8.84 1.33 3 7.17 3 14.34c0 2.52.74 4.97 2.14 7.07L3 31l9.77-2.56a13.28 13.28 0 006.24 1.6h.01c7.17 0 13.01-5.84 13.01-13.01 0-3.48-1.35-6.76-3.36-9.7zM16.01 27.3h-.01a11 11 0 01-5.61-1.54l-.4-.24-5.8 1.52 1.55-5.65-.26-.41a11.01 11.01 0 011.69-13.94 11.03 11.03 0 0118.82 7.79c0 6.07-4.94 11.01-11.01 11.01z"/>
+    </svg>
+  </a>
+
+  <a
+    href="https://www.facebook.com/brokredmexico/"
+    target="_blank"
+    rel="noopener"
+    class="social-btn facebook"
+    aria-label="Facebook"
+  >
+    <!-- Facebook SVG -->
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M22.68 0H1.32C.59 0 0 .59 0 1.32v21.36C0 23.41.59 24 1.32 24h11.5v-9.29H9.69v-3.62h3.13V8.41c0-3.1 1.89-4.79 4.66-4.79 1.33 0 2.47.1 2.8.14v3.24h-1.92c-1.5 0-1.79.71-1.79 1.76v2.3h3.58l-.47 3.62h-3.11V24h6.1c.73 0 1.32-.59 1.32-1.32V1.32C24 .59 23.41 0 22.68 0z"/>
+    </svg>
+  </a>
+</div>
+
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html"><span class="brand__mark"></span><span class="brand__text">Brokred</span></a>
+      <nav class="nav">
+        <a href="index.html#servicios">Servicios</a>
+        <a href="servicios.html">Detalle</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <h1>Contacto</h1>
+    <p class="muted">Envíanos tus datos y te contactamos para agendar.</p>
+
+    <section class="card">
+      <form class="form" id="contactForm">
+        <label class="field">
+          <span>Nombre</span>
+          <input required name="name" />
+        </label>
+
+        <label class="field">
+          <span>Teléfono / WhatsApp</span>
+          <input required name="phone" />
+        </label>
+
+        <label class="field">
+          <span>Mensaje</span>
+          <textarea name="message" rows="4" placeholder="Cuéntanos tu caso (opcional)"></textarea>
+        </label>
+
+        <button class="btn btn--primary btn--full" type="submit">Enviar</button>
+        <p class="form__hint">Esto abrirá tu correo o WhatsApp (según configuración).</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <small class="muted">© <span id="year"></span> Brokred</small>
+      <small class="muted">Contacto</small>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
