@@ -250,3 +250,68 @@ h1{margin:0 0 10px; font-size:40px; line-height:1.1}
 .social-btn.facebook {
   background: linear-gradient(135deg, #1877f2, #0f5bd7);
 }
+
+.header {
+  background-color: #ffffff;
+  padding: 15px 40px;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo img {
+  height: 70px;
+}
+
+
+.banner {
+  height: 280px;
+  background-image: url("../imagen/Cotizar-Imss.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner h1 {
+  color: white;
+  font-size: 42px;
+  background: rgba(0,0,0,0.5);
+  padding: 10px 25px;
+  border-radius: 6px;
+}
+
+.banner-servicios {
+  height: 280px;
+  background-image: url("../imagen/AsesorFinanciero2.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-servicios h1 {
+  color: white;
+  font-size: 42px;
+  background: rgba(0,0,0,0.5);
+  padding: 10px 25px;
+  border-radius: 6px;
+}
+
+.banner-contacto {
+  height: 280px;
+  background-image: url("../imagen/Cotizar-Imss.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-contacto h1 {
+  color: white;
+  font-size: 42px;
+  background: rgba(0,0,0,0.5);
+  padding: 10px 25px;
+  border-radius: 6px;
+}
