@@ -24,26 +24,57 @@ body{
 
 .container{max-width:1100px;margin:0 auto;padding:0 16px}
 
+/* ================= HEADER ================= */
 .header{
-  position:sticky; top:0; z-index:10;
+  position:sticky;
+  top:0;
+  z-index:10;
   background: rgba(11,18,32,.75);
   backdrop-filter: blur(10px);
   border-bottom:1px solid var(--border);
 }
+
 .header__inner{
-  display:flex; align-items:center; justify-content:space-between;
-  padding:14px 0; gap:12px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:8px 0;            /* más delgado */
+  gap:12px;
 }
 
-.brand{display:flex; align-items:center; gap:10px; color:var(--text); text-decoration:none}
-.brand__mark{
-  width:34px; height:34px; border-radius:12px;
-  background: linear-gradient(135deg, rgba(79,140,255,.9), rgba(170,90,255,.75));
-  box-shadow: var(--shadow);
+.brand{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  color:var(--text);
+  text-decoration:none;
 }
+
+/* Logo real (IMG) */
+/* ===== LOGO HEADER ===== */
+.brand__logo{
+  width:52px;        /* antes ~34px */
+  height:52px;
+  border-radius:12px;
+  object-fit:contain;
+}
+
+.brand__text{
+  font-size:20px;    /* más presencia */
+  font-weight:700;
+}
+
+
+.brand__logo--footer{
+  width:42px;
+  height:42px;
+  border-radius:10px;
+  box-shadow:none;
+}
+
 .brand__text{font-weight:700; letter-spacing:.2px}
-.brand--footer .brand__mark{width:28px;height:28px;border-radius:10px}
 
+/* Navegación */
 .nav{display:flex; align-items:center; gap:14px}
 .nav a{color:var(--muted); text-decoration:none}
 .nav a:hover{color:var(--text)}
@@ -61,6 +92,7 @@ body{
 }
 .mobileNav a:hover{color:var(--text); background:rgba(255,255,255,.04)}
 
+/* Botones */
 .btn{
   border:1px solid var(--border);
   background: rgba(255,255,255,.05);
@@ -79,8 +111,18 @@ body{
 .btn--ghost{background:transparent}
 .btn--full{width:100%}
 
-.hero{padding:42px 0 22px}
-.hero__grid{display:grid; grid-template-columns: 1.2fr .9fr; gap:18px; align-items:stretch}
+/* ================= HERO ================= */
+.hero{
+  padding:18px 0 22px; /* sube “Asesoría especializada” */
+}
+
+.hero__grid{
+  display:grid;
+  grid-template-columns: 1.2fr .9fr;
+  gap:18px;
+  align-items:stretch
+}
+
 .pill{
   display:inline-block;
   padding:6px 10px;
@@ -91,10 +133,14 @@ body{
   margin:0 0 10px;
   font-size:13px;
 }
+
 h1{margin:0 0 10px; font-size:40px; line-height:1.1}
+
 .lead{margin:0 0 16px; color:var(--muted); font-size:16px; line-height:1.6}
+
 .hero__cta{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:16px}
 
+/* Trust boxes */
 .trust{display:flex; gap:12px; flex-wrap:wrap}
 .trust__item{
   border:1px solid var(--border);
@@ -106,6 +152,7 @@ h1{margin:0 0 10px; font-size:40px; line-height:1.1}
 .trust__kpi{display:block; font-weight:700}
 .trust__txt{display:block; color:var(--muted); font-size:12px}
 
+/* Tarjeta formulario */
 .hero__card{
   border:1px solid var(--border);
   border-radius: var(--radius);
@@ -115,6 +162,7 @@ h1{margin:0 0 10px; font-size:40px; line-height:1.1}
 }
 .hero__card h2{margin:0 0 4px; font-size:18px}
 .muted{color:var(--muted)}
+
 .form{display:grid; gap:12px; margin-top:12px}
 .field span{display:block; color:var(--muted); font-size:13px; margin-bottom:6px}
 .field input, .field textarea, .field select{
@@ -131,9 +179,11 @@ h1{margin:0 0 10px; font-size:40px; line-height:1.1}
 }
 .form__hint{margin:0; font-size:12px; color:var(--muted)}
 
+/* ================= SECCIONES ================= */
 .section{padding:22px 0}
 .section__head{margin-bottom:12px}
 .section__head h2{margin:0 0 6px}
+
 .grid3{display:grid; grid-template-columns: repeat(3, 1fr); gap:14px}
 
 .card{
@@ -144,6 +194,7 @@ h1{margin:0 0 10px; font-size:40px; line-height:1.1}
   padding:16px;
 }
 .card h3{margin:0 0 6px}
+
 .link{color:var(--primary); text-decoration:none}
 .link:hover{text-decoration:underline}
 
@@ -156,6 +207,7 @@ h1{margin:0 0 10px; font-size:40px; line-height:1.1}
   display:flex; gap:12px; justify-content:space-between; align-items:center; flex-wrap:wrap;
 }
 
+/* ================= PASOS ================= */
 .steps{display:grid; grid-template-columns: repeat(3, 1fr); gap:14px}
 .step{
   border:1px solid var(--border);
@@ -172,6 +224,7 @@ h1{margin:0 0 10px; font-size:40px; line-height:1.1}
   font-weight:700;
 }
 
+/* ================= FAQ ================= */
 .faq{display:grid; gap:10px}
 .faq__item{
   border:1px solid var(--border);
@@ -182,10 +235,7 @@ h1{margin:0 0 10px; font-size:40px; line-height:1.1}
 .faq__item summary{cursor:pointer; font-weight:600}
 .faq__item p{margin:10px 0 0}
 
-.page{padding:22px 0 40px}
-.page__section{margin:14px 0}
-.list{margin:8px 0 0; padding-left:18px; color:var(--muted)}
-
+/* ================= FOOTER ================= */
 .footer{
   border-top:1px solid var(--border);
   padding:18px 0 28px;
@@ -200,6 +250,7 @@ h1{margin:0 0 10px; font-size:40px; line-height:1.1}
 .footer__links a:hover{color:var(--text)}
 .footer__legal{display:grid; gap:6px}
 
+/* ================= RESPONSIVE ================= */
 @media (max-width: 920px){
   .hero__grid{grid-template-columns: 1fr}
   .grid3{grid-template-columns: 1fr}
@@ -210,7 +261,7 @@ h1{margin:0 0 10px; font-size:40px; line-height:1.1}
   .mobileNav.is-open{display:block}
 }
 
-/* Floating Social Buttons */
+/* ================= Floating Social Buttons ================= */
 .social-float {
   position: fixed;
   right: 18px;
@@ -251,67 +302,285 @@ h1{margin:0 0 10px; font-size:40px; line-height:1.1}
   background: linear-gradient(135deg, #1877f2, #0f5bd7);
 }
 
-.header {
-  background-color: #ffffff;
-  padding: 15px 40px;
-  border-bottom: 1px solid #ddd;
+/* ===== IMAGENES POR SECCION ===== */
+
+/* HERO imagen */
+.hero__imageWrap{
+  margin-top: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: rgba(255,255,255,.03);
 }
 
-.logo img {
-  height: 70px;
+.hero__image{
+  width: 100%;
+  height: 180px;
+  display: block;
+  object-fit: cover;
+  opacity: .95;
+}
+
+/* Tarjetas Servicios con imagen */
+.card__img{
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,.08);
+  margin-bottom: 12px;
+}
+
+/* Callout con imagen + texto */
+.callout__left{
+  display:flex;
+  align-items:center;
+  gap: 14px;
+  flex: 1;
+  min-width: 260px;
+}
+
+.callout__img{
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  object-fit: cover;
+  border: 1px solid rgba(255,255,255,.10);
+}
+
+/* Responsive */
+@media (max-width: 920px){
+  .hero__image{ height: 160px; }
+  .callout__left{ width: 100%; }
+}
+
+/* ===== CONTACTO ===== */
+
+.contactHero{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:14px;
+  margin-bottom:14px;
+}
+
+.contactHero__img{
+  width: 360px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border:1px solid var(--border);
+  background: rgba(255,255,255,.03);
+  display:block;
+}
+
+.contactGrid{
+  display:grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap:14px;
+  align-items:start;
+}
+
+.contactInfo{
+  display:grid;
+  gap:10px;
+  margin-top:12px;
+}
+
+.miniBanner{
+  margin-top:14px;
+  border:1px solid var(--border);
+  border-radius: var(--radius);
+  background: rgba(255,255,255,.04);
+  overflow:hidden;
+}
+
+.miniBanner img{
+  width:100%;
+  height:140px;
+  object-fit: cover;
+  display:block;
+}
+
+.miniBanner > div{
+  padding:12px;
+}
+
+@media (max-width: 920px){
+  .contactHero{
+    flex-direction:column;
+    align-items:stretch;
+  }
+  .contactHero__img{
+    width:100%;
+    height:180px;
+  }
+  .contactGrid{
+    grid-template-columns: 1fr;
+  }
 }
 
 
-.banner {
-  height: 280px;
-  background-image: url("../imagen/Cotizar-Imss.jpg");
-  background-size: cover;
-  background-position: center;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+/* ===== CALLOUT CON IMAGEN GRANDE ===== */
+.callout--image{
+  display:grid;
+  grid-template-columns: 420px 1fr;
+  gap:18px;
+  align-items:center;
 }
 
-.banner h1 {
-  color: white;
-  font-size: 42px;
-  background: rgba(0,0,0,0.5);
-  padding: 10px 25px;
-  border-radius: 6px;
+.callout--image .callout__img{
+  width:100%;
+  height:260px;              /* 🔥 imagen grande */
+  object-fit:cover;
+  border-radius:16px;
+  border:1px solid var(--border);
+  box-shadow: var(--shadow);
 }
 
-.banner-servicios {
-  height: 280px;
-  background-image: url("../imagen/AsesorFinanciero2.jpg");
-  background-size: cover;
-  background-position: center;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+.callout__content h3{
+  margin-top:0;
 }
 
-.banner-servicios h1 {
-  color: white;
-  font-size: 42px;
-  background: rgba(0,0,0,0.5);
-  padding: 10px 25px;
-  border-radius: 6px;
+/* 📱 MÓVIL */
+@media (max-width: 920px){
+  .callout--image{
+    grid-template-columns: 1fr;
+  }
+  .callout--image .callout__img{
+    height:220px;
+  }
 }
 
-.banner-contacto {
-  height: 280px;
-  background-image: url("../imagen/Cotizar-Imss.jpg");
-  background-size: cover;
-  background-position: center;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+
+/* ===== CALLOUT FINAL (SERVICIOS) ===== */
+.callout--final{
+  margin-top:22px;
+  padding:24px 28px;          /* 🔥 más alto */
+  display:grid;
+  grid-template-columns: 120px 1fr auto;
+  gap:22px;
+  align-items:center;
 }
 
-.banner-contacto h1 {
-  color: white;
-  font-size: 42px;
-  background: rgba(0,0,0,0.5);
-  padding: 10px 25px;
-  border-radius: 6px;
+/* Imagen más grande */
+.callout--final .callout__img{
+  width:100px;
+  height:140px;               /* 🔥 se aprecia mejor */
+  object-fit:cover;
+  border-radius:14px;
+  border:1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+/* Texto */
+.callout--final h3{
+  margin:0 0 6px;
+  font-size:20px;             /* 🔥 más presencia */
+}
+
+.callout--final p{
+  font-size:15px;
+}
+
+/* Botón */
+.callout--final .btn{
+  padding:12px 18px;
+  font-size:15px;
+}
+
+/* 📱 MÓVIL */
+@media (max-width: 920px){
+  .callout--final{
+    grid-template-columns: 1fr;
+    text-align:center;
+    gap:16px;
+  }
+
+  .callout--final .callout__img{
+    margin:0 auto;
+    height:160px;
+    width:120px;
+  }
+}
+
+
+/* adaptacion para dispositivos moviles */
+/* ===== PÁGINAS INTERNAS (Servicios / Preguntas / Contacto / Cómo funciona) ===== */
+
+.page{padding:22px 0 40px}
+
+.pageHero{
+  display:grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap:16px;
+  align-items:center;
+  margin-bottom:16px;
+}
+
+.pageHero__img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius: var(--radius);
+  border:1px solid var(--border);
+  background: rgba(255,255,255,.03);
+  display:block;
+}
+
+.svcGrid{
+  display:grid;
+  gap:14px;
+}
+
+/* Card tipo “media object” (imagen izquierda, texto derecha) */
+.svcCard{
+  display:grid;
+  grid-template-columns: 260px 1fr;
+  gap:14px;
+  border:1px solid var(--border);
+  border-radius: var(--radius);
+  background: rgba(15,27,51,.72);
+  box-shadow: var(--shadow);
+  overflow:hidden;
+}
+
+.svcCard__img{
+  width:100%;
+  height:100%;
+  min-height:190px;
+  object-fit:cover;
+  display:block;
+  border-right:1px solid rgba(255,255,255,.08);
+}
+
+.svcCard__body{
+  padding:16px;
+}
+
+.svcCard__body h2{
+  margin:0 0 8px;
+}
+
+/* Responsive */
+@media (max-width: 920px){
+  .pageHero{grid-template-columns:1fr}
+  .pageHero__img{height:180px}
+  .svcCard{grid-template-columns:1fr}
+  .svcCard__img{
+    height:180px;
+    border-right:0;
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+}
+
+/* Ajuste móvil, para que no se vea gigante */
+@media (max-width: 768px){
+  .brand__logo{
+    width:44px;
+    height:44px;
+  }
+  .brand__text{
+    font-size:18px;
+  }
 }
